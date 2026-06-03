@@ -1,0 +1,155 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #fdf8f2;
+    color: #2c1f14;
+    line-height: 1.7;
+}
+
+/* ── Nav ──────────────────────────────── */
+
+header {
+    background-color: #2c1f14;
+    padding: 0 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    gap: 0.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: #e8d9c5;
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 1rem 1.25rem;
+    cursor: pointer;
+    letter-spacing: 0.04em;
+    transition: color 0.2s;
+}
+
+nav button:hover {
+    color: #c8963e;
+}
+
+/* ── Shared content wrapper ───────────── */
+
+#content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 4rem;
+}
+
+h1 {
+    font-size: 2.2rem;
+    font-weight: normal;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 1.4rem;
+    font-weight: normal;
+    color: #7a4f2a;
+    margin: 2rem 0 0.75rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+    margin-bottom: 1.75rem;
+}
+
+/* ── Homepage hero ────────────────────── */
+
+.hero {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.hero img {
+    margin-bottom: 1.5rem;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+}
+
+.tagline {
+    font-style: italic;
+    font-size: 1.15rem;
+    color: #7a4f2a;
+    margin-bottom: 0;
+}
+
+/* ── Homepage about blurb ─────────────── */
+
+.about {
+    border-top: 1px solid #ddd0c0;
+    padding-top: 2rem;
+}
+
+/* ── Menu page ────────────────────────── */
+
+.menu-page h1 {
+    margin-bottom: 0.25rem;
+}
+
+.disclaimer {
+    font-style: italic;
+    color: #9e7a54;
+    margin-bottom: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+}
+
+tr {
+    border-bottom: 1px solid #e8ddd0;
+}
+
+td {
+    padding: 0.6rem 0.25rem;
+    vertical-align: top;
+}
+
+td:last-child {
+    text-align: right;
+    white-space: nowrap;
+    color: #7a4f2a;
+    font-style: italic;
+    width: 4rem;
+}
+
+/* ── About page ───────────────────────── */
+
+.contact {
+    margin-top: 2rem;
+    border-top: 1px solid #ddd0c0;
+    padding-top: 1.5rem;
+}
+
+.contact h2 {
+    margin-top: 0;
+}
